@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://axelbase.github.io/gpu-roi-tool/sitemap.xml
+Sitemap: https://gpu-roi-tool.vercel.app/sitemap.xml
